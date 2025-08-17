@@ -28,13 +28,5 @@ A professional website for the **Cyberbirds**, providing news, schedules, and te
 
 ---
 
-## 📫 Connect with Me  
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/owen-akers/)  
-- 🌐 [Portfolio Website](https://owenakers.github.io/Owen-Portfolio-Website/)  
-- 📧 Email: owenakers10@gmail.com
-
----
-
 ⭐ Thanks for visiting my GitHub! Check out my pinned repositories to see what I’m working on.  
 
